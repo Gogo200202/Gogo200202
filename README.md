@@ -1,4 +1,4 @@
-### Good afternoon 👋
+### Good night 😴
 
 ## 🏆 LeetCode Achievements
 
@@ -27,5 +27,5 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## Quote of the day:
-<em>&quot;I believe that one of life's greatest risks is never daring to risk.&quot;</em> <br>
-— Oprah Winfrey
+<em>&quot;If you go out looking for friends, you're going to find they are very scarce. If you go out to be a friend, you'll find them everywhere.&quot;</em> <br>
+— Zig Ziglar
