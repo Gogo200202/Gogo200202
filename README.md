@@ -1,4 +1,4 @@
-### Good evening ☕
+### Happy weekend 🏝️
 
 ## 🏆 LeetCode Achievements
 
@@ -27,5 +27,5 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## Quote of the day:
-<em>&quot;This is the most simple and basic component of life: our struggles determine our successes.&quot;</em> <br>
-— Mark Manson
+<em>&quot;Believe in one thing too much and you have no room for new ideas.&quot;</em> <br>
+— Ray Bradbury
