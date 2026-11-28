@@ -27,5 +27,5 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## Quote of the day:
-<em>&quot;Happiness is a gift and the trick is not to expect it, but to delight in it when it comes.&quot;</em> <br>
-— Charles Dickens
+<em>&quot;We are all here for some special reason.&quot;</em> <br>
+— Robin Sharma
