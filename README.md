@@ -27,5 +27,5 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## Quote of the day:
-<em>&quot;Be regular and orderly in your life, so that you may be violent and original in your work.&quot;</em> <br>
-— Gustave Flaubert
+<em>&quot;If you try to micromanage yourself all you're going to do is make yourself miserable.&quot;</em> <br>
+— Naval Ravikant
