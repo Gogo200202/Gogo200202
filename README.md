@@ -27,5 +27,5 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## Quote of the day:
-<em>&quot;It's just a bad day, not a bad life.&quot;</em> <br>
-— Mary Engelbreit
+<em>&quot;What worries you, masters you.&quot;</em> <br>
+— John Locke
