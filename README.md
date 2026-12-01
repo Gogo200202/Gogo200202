@@ -1,10 +1,13 @@
-### Good afternoon 👋
+### Hi 👋
   ## 🏆 LeetCode Achievements
 
 
-![LeetCode Badges](https://leetcode-badge-showcase.vercel.app/api?username=Gogo200202&theme=dark&animated=true)
+
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Gogo200202?theme=dark&font=Noto%20Sans%20Yi&ext=heatmap)
+
+
+![LeetCode Badges](https://leetcode-badge-showcase.vercel.app/api?username=Gogo200202&theme=dark&animated=true)
 
 # 💫 About Me:
 🔭 I’m currently working on My very little 3d renderer<br>👯 I’m looking to collaborate on open sores projects<br>🤝 I’m looking for help with open sores projects<br>💬 Ask me about anything <br>⚡ I like challenging myself
