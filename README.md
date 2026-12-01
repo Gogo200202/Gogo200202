@@ -1,10 +1,10 @@
 ### Good afternoon 👋
+  ## 🏆 LeetCode Achievements
 
-## 🏆 LeetCode Achievements
 
-<img src="https://leetcode-stats-six.vercel.app/api?username=YOUR_USERNAME&amp;theme=dark" alt="LeetCode Stats">
+![LeetCode Badges](https://leetcode-badge-showcase.vercel.app/api?username=Gogo200202&theme=dark&animated=true)
 
-<img src="https://leetcode-badge-showcase.vercel.app/api?username=YOUR_USERNAME&amp;theme=dark&amp;animated=true" alt="LeetCode Badges">
+![LeetCode Stats](https://leetcard.jacoblin.cool/Gogo200202?theme=dark&font=Noto%20Sans%20Yi&ext=heatmap)
 
 # 💫 About Me:
 🔭 I’m currently working on My very little 3d renderer<br>👯 I’m looking to collaborate on open sores projects<br>🤝 I’m looking for help with open sores projects<br>💬 Ask me about anything <br>⚡ I like challenging myself
