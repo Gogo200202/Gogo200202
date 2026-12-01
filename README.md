@@ -1,4 +1,4 @@
-### Good evening ☕
+### Good afternoon 👋
 
 ## 🏆 LeetCode Achievements
 
@@ -27,5 +27,5 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## Quote of the day:
-<em>&quot;Love yourself with the same intensity you would use to pull yourself up if you were hanging off a cliff.&quot;</em> <br>
-— Kamal Ravikant
+<em>&quot;I can never decide whether my dreams are the result of my thoughts or my thoughts the result of my dreams.&quot;</em> <br>
+— D. H. Lawrence
